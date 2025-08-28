@@ -1,0 +1,110 @@
+/* ===== Estilo General ===== */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #e9ecef;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== Contenedor Principal ===== */
+.contenedor {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px 40px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* ===== Encabezados ===== */
+h1, h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* ===== Inputs, textarea y select ===== */
+input, textarea, select {
+  width: 100%;
+  margin: 8px 0;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #ced4da;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0,123,255,0.3);
+  outline: none;
+}
+
+/* ===== Botones ===== */
+button {
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 8px;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* ===== Botones del formulario ===== */
+.botones {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.botones button {
+  flex: 1;
+  padding: 12px 0;
+  background-color: #007bff;
+  color: #fff;
+}
+
+.botones button:hover {
+  background-color: #0056b3;
+}
+
+/* ===== Lista de resultados ===== */
+ul {
+  list-style-type: none;
+  padding-left: 0;
+  margin-top: 15px;
+}
+
+ul li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8f9fa;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+ul li:hover {
+  background: #e2e6ea;
+}
+
+/* ===== Botón eliminar dentro de lista ===== */
+ul li button {
+  flex: none;
+  background-color: #dc3545;
+  color: #fff;
+  padding: 5px 10px;
+  font-size: 14px;
+}
+
+ul li button:hover {
+  background-color: #b02a37;
+}
